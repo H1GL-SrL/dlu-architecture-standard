@@ -505,11 +505,11 @@ programme with two events whose noun was not in `dlu-core.yaml`. `lint_ontology.
 |----------|-------|---------|--------|
 | **RFC-0009 — register the event noun `program_proposal`** (`dlu-architecture-standard`, 🟡 **proposed, awaiting PO approval**): `program_proposal.submitted`, `program_proposal.decided` (producer `program_proposal_service`, no consumer); BOOK-04 Ch. 7 aggregate row `ProgramProposal`, BOOK-05 Annex A, CHANGELOG | 04 Ch. 7, 05 Annex A, 24 §6 | DT-45 (`dlu_builder_tk`) | `dlu_builder_tk` `tests/test_dt45_program_proposals_postgres.py`; `lint_ontology.py` OK against this registry |
 
-## RFC-0010 — personal ontology and one confidence formula (2026-12-30, proposed)
+## RFC-0010 — personal ontology and one confidence formula (2026-12-30, accepted)
 
 Three confidence formulas exist for the same evidence, and the view of a learner's own knowledge had no definition. This RFC
-proposes one visible formula (the EKG position paper's), the definition of *personal ontology* and its privacy rules.
+sets one visible formula (the EKG position paper's), the definition of *personal ontology* and its privacy rules.
 
 | Artefact | Books | Sprints | Checks |
 |----------|-------|---------|--------|
-| **RFC-0010 — personal ontology and one confidence formula** (`dlu-architecture-standard`, 🟡 **proposed, awaiting PO approval**): visible C = `1 − 2·√Var`; Bayesian engine authoritative per institution; readiness with explicit blockers; decay at read time; tutor conversations closed to staff. No new class, edge or event noun | 01 Ch. 6, 06 L4 + Ch. 8-9, 09A Ch. 2, 13 Ch. 5 (amended when implemented) | — | reference test on the paper's worked example in the reference implementation: expected failure until the formula is implemented, then blocking |
+| **RFC-0010 — personal ontology and one confidence formula** (`dlu-architecture-standard`, **accepted 2026-12-30**, 🟡 not implemented yet): visible C = `1 − 2·√Var`; Bayesian engine authoritative per institution; readiness with explicit blockers; decay at read time; tutor conversations closed to staff. No new class, edge or event noun | 01 Ch. 6, 06 L4 + Ch. 8-9, 09A Ch. 2, 13 Ch. 5 (amended when implemented) | — | reference test on the paper's worked example in the reference implementation: expected failure until the formula is implemented, then blocking |

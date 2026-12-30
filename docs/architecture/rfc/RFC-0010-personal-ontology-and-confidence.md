@@ -1,6 +1,6 @@
 # RFC-0010 — Personal ontology and one confidence formula
 
-Status: **Proposed** (2026-12-30) — awaiting product-owner and architect approval
+Status: **Accepted** (2026-12-30) — product owner and architect; not implemented yet
 Owner Books: **06** (Student Digital Twin, L4 and Ch. 8-9) · **01** (Ch. 6, learner model) · **09A** (Ch. 2, mastery semantics) · **13** (Ch. 5, learner plane)
 Implements: the learner model of the EKG position paper, §2.2-2.3 and §4
 
@@ -83,7 +83,7 @@ Rules that come with it:
 
 ### 4. Decision (c): prerequisite readiness
 
-Two formulas are on the table. With E as input:
+Two formulas were compared. With E as input:
 
 | Case | Product (paper) `R = Π E(p)` | Weighted geometric mean `R = Π (ε + (1−ε)·E(p))^(w/Σw)`, ε = 0.05 |
 |---|---|---|
@@ -96,7 +96,7 @@ The product makes a weak prerequisite very visible, but it falls with the *numbe
 ones give 0.53, so the better a course is modelled, the less ready its learners look. The geometric mean can be compared
 across concepts, but it hides a single weak prerequisite.
 
-**Recommended:** the geometric mean for the number, plus an explicit list of **blockers**: every approved prerequisite
+**Chosen:** the geometric mean for the number, plus an explicit list of **blockers**: every approved prerequisite
 with evidence and E < 0.5 (the value the paper uses in §5.2; versioned). The answer to "what is holding me back" comes
 from the list, not from the number.
 
@@ -185,8 +185,8 @@ Rollback: flag off, or a parameter version with `cutover_status = shadow`.
 
 | Decision | Outcome | By | Date |
 |---|---|---|---|
-| (a) Confidence formula | pending | | |
-| (b) Authoritative engine | pending | | |
-| (c) Readiness | pending | | |
-| (d) Decay at read time | pending | | |
-| Privacy (§6) | pending | | |
+| (a) Confidence: paper formula | accepted | product owner and architect | 2026-12-30 |
+| (b) Bayesian engine, per institution | accepted | product owner and architect | 2026-12-30 |
+| (c) Readiness: geometric mean on E, plus blockers | accepted | product owner and architect | 2026-12-30 |
+| (d) Decay at read time | accepted | product owner and architect | 2026-12-30 |
+| Privacy (§6) | accepted | product owner and architect | 2026-12-30 |
