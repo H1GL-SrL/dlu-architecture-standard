@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **RFC-0010 — personal ontology and one confidence formula (2026-12-30, proposed, awaiting product-owner approval)**.
+  Defines the personal ontology as a view over canonical concepts (never a copy per learner), proposes the EKG position
+  paper's confidence as the only one shown, and states who may see what. No registry change; Book amendments follow the
+  implementation. TRACEABILITY synced.
 - **RFC-0009 — register the event noun `program_proposal` (2026-11-04, proposed, awaiting
   product-owner approval)**. DT-45 (gap S6-08, PO-approved design 2026-11-02) ships the proposal of
   a new study programme (`ProgramProposal`: draft, submitted, endorsed, approved, activated,
